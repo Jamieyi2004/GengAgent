@@ -61,3 +61,19 @@ CSV 第一条记录为表头，带换行的单元格仍算一个记录。XLSX �
 - [任务](benchmark/tasks.json) 中的 resume 是从 0 开始的父题下标。第 8、9 题从同一个单次口径分叉，第 11 题继承第 10 题。其余题均隔离。模型只见题干、当前材料别名和本分支已有证据。书目服务限定为一条真实记录的离线快照，故障组注入超时或空结果。没有自由访问文件系统的工具。
 - replay.py 的固定回放使用预写分支，只验证工具与流程。eval --model 走实际模型选工具，另存 reports/model-*。只有全部题跑完才加载 [人工标准](benchmark/rubric.json)。每行依次为标签、依据、误报模式、是否正常对照、必要材料及锚点。自动评分是严格标签和位置检查，同义词可能漏判，否定句也可能误判。提交模型成绩前须逐句复核引用是否支持，不能直接把锚点命中率当作语义正确率。
 - [本次汇总](reports/replay-97bc3353/summary.json) 与各编号目录保存本次原始计数。新增运行写入新目录。[真实书目](reports/online/state.json) 与 [数表实算](reports/tables/state.json) 独立保存。来源日期、网址与可核位置见 [案例卡](cases.json)。同一内容多处转载不算多份独立证据。
+
+## 真实论文的验证实验
+
+[三页实验报告](reports/实验报告.pdf) · [原始结果](reports/validation/results.json) · [先前的工具回归报告](reports/baseline/实验报告.pdf)
+
+本实验验证已公开的具体疑点。使用 SRI Lab 提供的生成假设，从两个指定版本的 PDF 重新提取绘图坐标，按前半段拟合、后半段检验。运行方式如下。
+
+```bash
+python verify_public.py --offline
+python verify_public.py
+python verify_public.py --offline --pdf-dir ./papers
+```
+
+第一条直接从归档坐标复算，第二条联网下载两份 arXiv v1 并复查公开页面，第三条使用自行下载的 2610.17953v1.pdf 和 2612.24945v1.pdf。出版关系均用 reports/online 的 Crossref 实测快照。默认输出 .geng/validation，不覆盖归档。联网返回状态可能随时间变化。固定验证脚本不调用模型。没有原始运行日志时，图中偏差的重建不能证明训练过程或作者动机。
+
+reports/validation 的 .npy 数组按组、组内线条、点序排列，最后一条为粗线。results.json 提供候选假设来源、PDF 摘要、路径序号、比例系数、各组误差和访问失败记录。图 1 显示 A1 第 1 组的首条细线，点序 51–70。完整测试范围见正文。
