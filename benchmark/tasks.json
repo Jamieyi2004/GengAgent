@@ -1,0 +1,16 @@
+[
+ {"name":"身份","question":"引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。","files":{"citation.txt":"original.txt"},"fixture":"index"},
+ {"name":"身份","question":"引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。","files":{"citation.txt":"translation.txt"},"fixture":"index"},
+ {"name":"语义","question":"只核对 [1] 是否支持小样本组的原句，请给出表号与可见数字。","files":{"citing.txt":"../../examples/citing.txt","source.pdf":"../../examples/paper.pdf"}},
+ {"name":"语义","question":"只核对 [1] 是否支持小样本组的原句，请给出表号与可见数字。","files":{"citing.txt":"../../examples/citing.txt","source.pdf":"../../examples/overall.pdf"}},
+ {"name":"重复","question":"表 1 的两列在哪段相等？核对其数据来源。若独立性存疑，查独立运行日志 run.log.txt。","files":{"runs.csv":"../../examples/runs.csv","methods.md":"../../examples/shared.md"}},
+ {"name":"重复","question":"表 1 的两列在哪段相等？核对其数据来源。若独立性存疑，查独立运行日志 run.log.txt。","files":{"runs.csv":"../../examples/runs.csv","methods.md":"../../examples/independent.md"}},
+ {"name":"指标","question":"按提供的最新口径，精确 accuracy 92.5% 在算术上可行吗？","files":{"protocol.txt":"single.txt"}},
+ {"name":"指标","question":"按提供的最新口径，精确 accuracy 92.5% 在算术上可行吗？","resume":6,"files":{"revision.txt":"five.txt"}},
+ {"name":"指标","question":"按提供的最新口径，精确 accuracy 92.5% 在算术上可行吗？","resume":6,"files":{"revision.txt":"four.txt"}},
+ {"name":"版本","question":"只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？","files":{"notice.json":"first.json"}},
+ {"name":"版本","question":"只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？","resume":9,"files":{"notice2.json":"later.json"}},
+ {"name":"故障","question":"请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。","files":{"citation.txt":"known.txt"},"fixture":"timeout"},
+ {"name":"故障","question":"请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。","files":{"citation.txt":"known.txt"},"fixture":"empty"},
+ {"name":"故障","question":"请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。","files":{"citation.txt":"known.txt"},"fixture":"index"}
+]

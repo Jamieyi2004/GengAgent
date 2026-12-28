@@ -1,0 +1,163 @@
+[
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://www.nature.com/articles/s41586-026-10942-5",
+    "HTTP": 503,
+    "长度": 8739,
+    "响应摘要": "64a9edef65842368b682c562ae0ac352c2113e63f0133b16dd82aef7d1d087eb"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://www.nature.com/articles/s41586-025-09409-w",
+    "HTTP": 503,
+    "长度": 8739,
+    "响应摘要": "ef87c6b9f9cae8faba8ee0f406b6b7f8836cabc5789a727eeaab27570d2faef6"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://www.nature.com/articles/s43018-026-01224-0",
+    "HTTP": 503,
+    "长度": 8739,
+    "响应摘要": "731c5addefe00af4eec63532a12754ae14c8517e216cb90f3a8abeb495c17892"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://www.nature.com/articles/s41556-026-02001-y",
+    "HTTP": 503,
+    "长度": 8739,
+    "响应摘要": "468cafc8f89ae015e7b266ce1ff8b1e114e5f8477ff0f949bd4774cc54bf799a"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://arxiv.org/abs/2610.17953v2",
+    "HTTP": 200,
+    "长度": 43536,
+    "响应摘要": "f832f52d368b24e40e45a3db988ab7811f5211759097a1b7ce558f5ac8924406"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/",
+    "HTTP": 200,
+    "长度": 62218,
+    "响应摘要": "c3ddf98455d9eb818b9ea94e98a6e121090ab3bf4ede7e8c9763f649b875cfd8"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+    "HTTP": 200,
+    "长度": 553958,
+    "响应摘要": "83069fa99fb505dab5c42a21d8e7bee4c392964cbdd9678fa502f99260538164"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://cnic.cas.cn/cdi/kydd/202608/t20260817_8260894.html",
+    "HTTP": 200,
+    "长度": 15208,
+    "响应摘要": "ba370263f88148017591c5adc2c0ea79a919615c2f52902135f6b6aa09f19cb2"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-position-paper-track/",
+    "HTTP": 200,
+    "长度": 71930,
+    "响应摘要": "b9ea85ad4cc901c0c4f2f1a07c14a69544ce0ed273d117753a92c859b5a52e85"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://aclanthology.org/2025.naacl-long.262/",
+    "HTTP": 200,
+    "长度": 50831,
+    "响应摘要": "79e6cab985317dc3357288397b19aca4d3a9cbd5fcbc50ca0210d9d91f449cb6"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://m.bjnews.com.cn/detail/1779245090168172.html",
+    "HTTP": 200,
+    "长度": 61499,
+    "响应摘要": "87e1262476a855e0d8dd53bad994cda77e4afc51a72bcfc9810196359028e972"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+    "HTTP": 200,
+    "长度": 207017,
+    "响应摘要": "ad99183da36735f0a910c8521f91c584d66ac2648a74aef711c6deb1a1d55a12"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0",
+    "HTTP": 200,
+    "长度": 1091167,
+    "响应摘要": "b471265c602cbb99dd2579461bbaabb7c30c2abd5f2d8783227f5ae61ead6ce9"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://api.crossref.org/works/10.1038/s41586-025-09409-w",
+    "HTTP": 200,
+    "长度": 7070,
+    "响应摘要": "2758727d89b597ea8b389ffff402e35b554f458d04e25da2b50b05f7764789fb"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://api.crossref.org/works/10.1038/s41586-026-10942-5",
+    "HTTP": 200,
+    "长度": 7071,
+    "响应摘要": "67b592409d4a8856f3634cc5b8e0efa231ce88b70fb7bbea68795f8cd334b388"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://api.crossref.org/works/10.1038/s43018-026-01224-0",
+    "HTTP": 200,
+    "长度": 5781,
+    "响应摘要": "272dbeb9d060445d5b4341ef3947cff05cf1a1940f4bfe60b9c48df084bd4dc1"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://api.crossref.org/works/10.1038/s41556-026-02001-y",
+    "HTTP": 200,
+    "长度": 5908,
+    "响应摘要": "c1e97ec774367e580c9adb0e3bf8b18aae320a8888c45d65c9086fc310c9f51e"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://datasets-server.huggingface.co/first-rows?dataset=edinburgh-dawg%2Fmmlu-redux-2.0&config=elementary_mathematics&split=test",
+    "HTTP": 200,
+    "长度": 34420,
+    "响应摘要": "8837f99e2f70bcc4c6bf889964a67d3708e6f6ae417d33c2ce0d0e787a51a8b9"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://huggingface.co/api/datasets/edinburgh-dawg/mmlu-redux-2.0/tree/main",
+    "HTTP": 200,
+    "长度": 6254,
+    "响应摘要": "37e3229a5c421391c6eaa38e47d529b8499440c2d082e212da8e81ad021bf7e9"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://science.caixin.com/m/2026-07-30/102469464.html",
+    "HTTP": 200,
+    "长度": 46119,
+    "响应摘要": "813cd92fbe8a31b86f5e88f021c07b519e993db3fb7e408b7acea351b8db1154"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://aclanthology.org/2025.naacl-long.262.pdf",
+    "HTTP": 200,
+    "长度": 523001,
+    "响应摘要": "da2c7930743c7e4773fa2d3295b88bee1afc3ac6b059760a61c2d2aa91a1f2c0"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities",
+    "HTTP": 200,
+    "长度": 224668,
+    "响应摘要": "6f3816331d560d5373154b344a1b73d7b4bbfdfce474d66c62a1fca29425c29b"
+  },
+  {
+    "获取日": "2026-12-28",
+    "网址": "https://www.jiemian.com/article/14445703.html",
+    "HTTP": 200,
+    "长度": 112519,
+    "响应摘要": "a79421d6c68e26a39057d0e049f4c1529c79455a71d04ab8660a83940fdc8dd0"
+  }
+]

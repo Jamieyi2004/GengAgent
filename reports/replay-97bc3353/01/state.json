@@ -1,0 +1,166 @@
+{
+  "question": "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。",
+  "blind": true,
+  "materials": {
+    "citation.txt": {
+      "path": "files/86889ab55d4408f6c96cee69227280cadc64a1cf5f21425f361cdbb65408ef8d.txt",
+      "sha256": "86889ab55d4408f6c96cee69227280cadc64a1cf5f21425f361cdbb65408ef8d"
+    }
+  },
+  "evidence": {
+    "E01": {
+      "id": "E01",
+      "type": "read_document",
+      "title": "citation.txt",
+      "location": "L1–2",
+      "at": "2026-12-28T08:25:45+00:00",
+      "action": {
+        "file": "citation.txt"
+      },
+      "observation": {
+        "片段": [
+          {
+            "位置": "L1–2",
+            "摘录": "L1 教学改写，读者提供的英文译名为 Electrodynamics in Moving Bodies。\nL2 参考条目 [1] A. Einstein，1905，Zur Elektrodynamik bewegter Körper，Annalen der Physik。"
+          }
+        ],
+        "命中数": 1,
+        "无文本页": [],
+        "限制": "未做 OCR；表格若错位请索取源表"
+      },
+      "path": "files/86889ab55d4408f6c96cee69227280cadc64a1cf5f21425f361cdbb65408ef8d.txt",
+      "sha256": "86889ab55d4408f6c96cee69227280cadc64a1cf5f21425f361cdbb65408ef8d"
+    },
+    "E02": {
+      "id": "E02",
+      "type": "bibliography",
+      "title": "Crossref 离线目录",
+      "location": "catalog.json · title / authors / year / doi",
+      "at": "2026-12-28T08:25:45+00:00",
+      "action": {
+        "title": "Zur Elektrodynamik bewegter Körper",
+        "authors": [
+          "Einstein"
+        ],
+        "year": 1905
+      },
+      "observation": {
+        "候选": [
+          {
+            "title": "Zur Elektrodynamik bewegter Körper",
+            "doi": "10.1002/andp.19053221004",
+            "authors": [
+              "A. Einstein"
+            ],
+            "year": [
+              1905
+            ],
+            "venue": "Annalen der Physik",
+            "url": "https://doi.org/10.1002/andp.19053221004",
+            "相符": [
+              "title",
+              "authors",
+              "year"
+            ],
+            "需核对": [],
+            "未知": []
+          }
+        ]
+      },
+      "path": "files/catalog.json",
+      "sha256": "ee29a503200d49c35e90dc9a5708c9aa523023c3ea7fc6e3e235d4040eb3ce21"
+    }
+  },
+  "attempts": [
+    {
+      "tool": "read_document",
+      "args": {
+        "file": "citation.txt"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E01"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "title": "Electrodynamics in Moving Bodies"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+      ],
+      "gaps": [],
+      "status": "未命中",
+      "error": "单条离线书目快照，译名无命中"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "title": "Zur Elektrodynamik bewegter Körper",
+        "authors": [
+          "Einstein"
+        ],
+        "year": 1905
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E02"
+    }
+  ],
+  "reports": [
+    {
+      "mode": "确定性回放",
+      "reason": "取证结束",
+      "at": "2026-12-28T08:25:45+00:00",
+      "seconds": 0.004,
+      "calls": 3,
+      "attempts": [
+        0,
+        3
+      ],
+      "verdict": "已匹配",
+      "findings": [
+        {
+          "text": "原条目可用作者 Einstein 和年份 1905 复查。",
+          "refs": [
+            {
+              "id": "E01",
+              "anchor": "Einstein"
+            }
+          ]
+        },
+        {
+          "text": "原题名、作者与年份匹配，DOI 10.1002/andp.19053221004。",
+          "refs": [
+            {
+              "id": "E02",
+              "anchor": "10.1002/andp.19053221004"
+            }
+          ]
+        }
+      ],
+      "claims": [
+        "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+      ],
+      "gaps": []
+    }
+  ],
+  "claims": [
+    "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+  ],
+  "gaps": [],
+  "cache": {
+    "f5e071f7f47a4956f992c2781854f6a611d5cd17d20bd6558d59529a42cff089": "E01",
+    "f45003d05aaf9ff7e2771062bd988238dbae7896fe744f883a786d5e20e1965c": "E02"
+  },
+  "urls": []
+}

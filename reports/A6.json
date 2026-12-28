@@ -1,0 +1,26 @@
+{
+  "25": {
+    "answer": 1,
+    "correct_answer": "0",
+    "error_type": "wrong_groundtruth",
+    "potential_reason": null,
+    "原选项": "−23",
+    "修订选项": "−71",
+    "本项目验算": -71
+  },
+  "70": {
+    "answer": 1,
+    "correct_answer": "1",
+    "error_type": "bad_question_clarity",
+    "potential_reason": null
+  },
+  "来源": {
+    "主体": "作者数据集快照",
+    "日期": "2026-12-28",
+    "网址": "https://datasets-server.huggingface.co/first-rows?dataset=edinburgh-dawg%2Fmmlu-redux-2.0&config=elementary_mathematics&split=test",
+    "位置": "elementary_mathematics/test，零基 row_idx=25",
+    "类别": "已核事实",
+    "摘记": "方程 −47=g+24，原索引 1（−23），修订索引 0（−71）。移项得 −47−24=−71，理由为本项目验算。",
+    "版本关系": "372ea425445d51e1ba1188c56e5e893f8138621f"
+  }
+}

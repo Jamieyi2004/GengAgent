@@ -1,0 +1,508 @@
+{
+  "question": "在线取证测试，核对论文处理记录及真实书目信息",
+  "blind": false,
+  "materials": {},
+  "evidence": {
+    "E01": {
+      "id": "E01",
+      "type": "bibliography",
+      "title": "https://api.crossref.org/works/10.1038/s41586-025-09409-w",
+      "location": "候选记录 / 版本关系",
+      "at": "2026-12-28T08:22:39+00:00",
+      "action": {
+        "doi": "10.1038/s41586-025-09409-w"
+      },
+      "observation": {
+        "候选": [
+          {
+            "doi": "10.1038/s41586-025-09409-w",
+            "title": "Author Correction: Human HDAC6 senses valine abundancy to regulate DNA damage",
+            "year": [
+              2025
+            ],
+            "发布日期": [
+              [
+                2025,
+                7,
+                25
+              ]
+            ],
+            "venue": "Nature",
+            "authors": [
+              "Jiali Jin",
+              "Tong Meng",
+              "Yuanyuan Yu",
+              "Shuheng Wu",
+              "Chen-Chen Jiao",
+              "Sihui Song",
+              "Ya-Xu Li",
+              "Yu Zhang",
+              "Yuan-Yuan Zhao",
+              "Xinran Li",
+              "Zixin Wang",
+              "Yu-Fan Liu",
+              "Runzhi Huang",
+              "Jieling Qin",
+              "Yihua Chen",
+              "Hao Cao",
+              "Xiao Tan",
+              "Xin Ge",
+              "Cong Jiang",
+              "Jianhuang Xue",
+              "Jian Yuan",
+              "Dianqing Wu",
+              "Wei Wu",
+              "Ci-Zhong Jiang",
+              "Ping Wang"
+            ],
+            "url": "https://doi.org/10.1038/s41586-025-09409-w",
+            "出版关系": [
+              {
+                "DOI": "10.1038/s41586-024-08248-5",
+                "type": "correction",
+                "label": "Correction",
+                "source": "retraction-watch",
+                "updated": {
+                  "date-parts": [
+                    [
+                      2025,
+                      7,
+                      25
+                    ]
+                  ],
+                  "date-time": "2025-07-25T00:00:00Z",
+                  "timestamp": 1753401600000
+                },
+                "record-id": "72835"
+              },
+              {
+                "DOI": "10.1038/s41586-024-08248-5",
+                "type": "correction",
+                "label": "Correction",
+                "source": "publisher",
+                "updated": {
+                  "date-parts": [
+                    [
+                      2025,
+                      7,
+                      25
+                    ]
+                  ],
+                  "date-time": "2025-07-25T00:00:00Z",
+                  "timestamp": 1753401600000
+                }
+              }
+            ],
+            "相关版本": {},
+            "题名相似度": null,
+            "相符": [
+              "doi"
+            ],
+            "需核对": [],
+            "未知": []
+          }
+        ],
+        "范围": "单条标识符或前五候选，差异可能来自译名、转写或版本。题录不能证明正文结论。"
+      },
+      "url": "https://api.crossref.org/works/10.1038/s41586-025-09409-w",
+      "sha256": "2758727d89b597ea8b389ffff402e35b554f458d04e25da2b50b05f7764789fb",
+      "path": "files/2758727d89b597ea8b389ffff402e35b554f458d04e25da2b50b05f7764789fb.txt"
+    },
+    "E02": {
+      "id": "E02",
+      "type": "bibliography",
+      "title": "https://api.crossref.org/works/10.1038/s41586-026-10942-5",
+      "location": "候选记录 / 版本关系",
+      "at": "2026-12-28T08:22:39+00:00",
+      "action": {
+        "doi": "10.1038/s41586-026-10942-5"
+      },
+      "observation": {
+        "候选": [
+          {
+            "doi": "10.1038/s41586-026-10942-5",
+            "title": "Retraction Note: Human HDAC6 senses valine abundancy to regulate DNA damage",
+            "year": [
+              2026
+            ],
+            "发布日期": [
+              [
+                2026,
+                7,
+                29
+              ]
+            ],
+            "venue": "Nature",
+            "authors": [
+              "Jiali Jin",
+              "Tong Meng",
+              "Yuanyuan Yu",
+              "Shuheng Wu",
+              "Chen-Chen Jiao",
+              "Sihui Song",
+              "Ya-Xu Li",
+              "Yu Zhang",
+              "Yuan-Yuan Zhao",
+              "Xinran Li",
+              "Zixin Wang",
+              "Yu-Fan Liu",
+              "Runzhi Huang",
+              "Jieling Qin",
+              "Yihua Chen",
+              "Hao Cao",
+              "Xiao Tan",
+              "Xin Ge",
+              "Cong Jiang",
+              "Jianhuang Xue",
+              "Jian Yuan",
+              "Dianqing Wu",
+              "Wei Wu",
+              "Ci-Zhong Jiang",
+              "Ping Wang"
+            ],
+            "url": "https://doi.org/10.1038/s41586-026-10942-5",
+            "出版关系": [
+              {
+                "DOI": "10.1038/s41586-024-08248-5",
+                "type": "retraction",
+                "label": "Retraction",
+                "source": "retraction-watch",
+                "updated": {
+                  "date-parts": [
+                    [
+                      2026,
+                      7,
+                      29
+                    ]
+                  ],
+                  "date-time": "2026-07-29T00:00:00Z",
+                  "timestamp": 1785283200000
+                },
+                "record-id": "72834"
+              },
+              {
+                "DOI": "10.1038/s41586-024-08248-5",
+                "type": "retraction",
+                "label": "Retraction",
+                "source": "publisher",
+                "updated": {
+                  "date-parts": [
+                    [
+                      2026,
+                      7,
+                      29
+                    ]
+                  ],
+                  "date-time": "2026-07-29T00:00:00Z",
+                  "timestamp": 1785283200000
+                }
+              }
+            ],
+            "相关版本": {},
+            "题名相似度": null,
+            "相符": [
+              "doi"
+            ],
+            "需核对": [],
+            "未知": []
+          }
+        ],
+        "范围": "单条标识符或前五候选，差异可能来自译名、转写或版本。题录不能证明正文结论。"
+      },
+      "url": "https://api.crossref.org/works/10.1038/s41586-026-10942-5",
+      "sha256": "67b592409d4a8856f3634cc5b8e0efa231ce88b70fb7bbea68795f8cd334b388",
+      "path": "files/67b592409d4a8856f3634cc5b8e0efa231ce88b70fb7bbea68795f8cd334b388.txt"
+    },
+    "E03": {
+      "id": "E03",
+      "type": "bibliography",
+      "title": "https://api.crossref.org/works/10.1038/s43018-026-01224-0",
+      "location": "候选记录 / 版本关系",
+      "at": "2026-12-28T08:22:40+00:00",
+      "action": {
+        "doi": "10.1038/s43018-026-01224-0"
+      },
+      "observation": {
+        "候选": [
+          {
+            "doi": "10.1038/s43018-026-01224-0",
+            "title": "Retraction Note: Targeted activation of ferroptosis in colorectal cancer via LGR4 targeting overcomes acquired drug resistance",
+            "year": [
+              2026
+            ],
+            "发布日期": [
+              [
+                2026,
+                7,
+                29
+              ]
+            ],
+            "venue": "Nature Cancer",
+            "authors": [
+              "Hao Zheng",
+              "Jinming Liu",
+              "Qi Cheng",
+              "Qianping Zhang",
+              "Yaoyao Zhang",
+              "Lingyu Jiang",
+              "Yan Huang",
+              "Wenlei Li",
+              "Yanping Zhao",
+              "Guo Chen",
+              "Fan Yu",
+              "Lei Liu",
+              "Yanjun Li",
+              "Xudong Liao",
+              "Lai Xu",
+              "Yi Xiao",
+              "Zhibo Zheng",
+              "Ming Li",
+              "Hongyi Wang",
+              "Gang Hu",
+              "Lei Du",
+              "Quan Chen"
+            ],
+            "url": "https://doi.org/10.1038/s43018-026-01224-0",
+            "出版关系": [
+              {
+                "DOI": "10.1038/s43018-023-00715-8",
+                "type": "retraction",
+                "label": "Retraction",
+                "source": "publisher",
+                "updated": {
+                  "date-parts": [
+                    [
+                      2026,
+                      7,
+                      29
+                    ]
+                  ],
+                  "date-time": "2026-07-29T00:00:00Z",
+                  "timestamp": 1785283200000
+                }
+              }
+            ],
+            "相关版本": {},
+            "题名相似度": null,
+            "相符": [
+              "doi"
+            ],
+            "需核对": [],
+            "未知": []
+          }
+        ],
+        "范围": "单条标识符或前五候选，差异可能来自译名、转写或版本。题录不能证明正文结论。"
+      },
+      "url": "https://api.crossref.org/works/10.1038/s43018-026-01224-0",
+      "sha256": "272dbeb9d060445d5b4341ef3947cff05cf1a1940f4bfe60b9c48df084bd4dc1",
+      "path": "files/272dbeb9d060445d5b4341ef3947cff05cf1a1940f4bfe60b9c48df084bd4dc1.txt"
+    },
+    "E04": {
+      "id": "E04",
+      "type": "bibliography",
+      "title": "https://api.crossref.org/works/10.1038/s41556-026-02001-y",
+      "location": "候选记录 / 版本关系",
+      "at": "2026-12-28T08:22:40+00:00",
+      "action": {
+        "doi": "10.1038/s41556-026-02001-y"
+      },
+      "observation": {
+        "候选": [
+          {
+            "doi": "10.1038/s41556-026-02001-y",
+            "title": "Author Correction: Increasing the efficiency and targeting range of cytidine base editors through fusion of a single-stranded DNA-binding protein domain",
+            "year": [
+              2026
+            ],
+            "发布日期": [
+              [
+                2026,
+                6,
+                17
+              ]
+            ],
+            "venue": "Nature Cell Biology",
+            "authors": [
+              "Xiaohui Zhang",
+              "Liang Chen",
+              "Biyun Zhu",
+              "Liren Wang",
+              "Caiyu Chen",
+              "Mengjia Hong",
+              "Yifan Huang",
+              "Huiying Li",
+              "Honghui Han",
+              "Bailian Cai",
+              "Weishi Yu",
+              "Shuming Yin",
+              "Lei Yang",
+              "Zuozhen Yang",
+              "Meizhen Liu",
+              "Ying Zhang",
+              "Zhiyong Mao",
+              "Yuxuan Wu",
+              "Mingyao Liu",
+              "Dali Li"
+            ],
+            "url": "https://doi.org/10.1038/s41556-026-02001-y",
+            "出版关系": [
+              {
+                "DOI": "10.1038/s41556-020-0518-8",
+                "type": "correction",
+                "label": "Correction",
+                "source": "publisher",
+                "updated": {
+                  "date-parts": [
+                    [
+                      2026,
+                      6,
+                      17
+                    ]
+                  ],
+                  "date-time": "2026-06-17T00:00:00Z",
+                  "timestamp": 1781654400000
+                }
+              }
+            ],
+            "相关版本": {},
+            "题名相似度": null,
+            "相符": [
+              "doi"
+            ],
+            "需核对": [],
+            "未知": []
+          }
+        ],
+        "范围": "单条标识符或前五候选，差异可能来自译名、转写或版本。题录不能证明正文结论。"
+      },
+      "url": "https://api.crossref.org/works/10.1038/s41556-026-02001-y",
+      "sha256": "c1e97ec774367e580c9adb0e3bf8b18aae320a8888c45d65c9086fc310c9f51e",
+      "path": "files/c1e97ec774367e580c9adb0e3bf8b18aae320a8888c45d65c9086fc310c9f51e.txt"
+    },
+    "E05": {
+      "id": "E05",
+      "type": "bibliography",
+      "title": "https://api.crossref.org/works/10.1002/andp.19053221004",
+      "location": "候选记录 / 版本关系",
+      "at": "2026-12-28T08:22:40+00:00",
+      "action": {
+        "doi": "10.1002/andp.19053221004"
+      },
+      "observation": {
+        "候选": [
+          {
+            "doi": "10.1002/andp.19053221004",
+            "title": "Zur Elektrodynamik bewegter Körper",
+            "year": [
+              1905,
+              2006
+            ],
+            "发布日期": [
+              [
+                1905,
+                1
+              ]
+            ],
+            "venue": "Annalen der Physik",
+            "authors": [
+              "A. Einstein"
+            ],
+            "url": "https://doi.org/10.1002/andp.19053221004",
+            "出版关系": [],
+            "相关版本": {},
+            "题名相似度": null,
+            "相符": [
+              "doi"
+            ],
+            "需核对": [],
+            "未知": []
+          }
+        ],
+        "范围": "单条标识符或前五候选，差异可能来自译名、转写或版本。题录不能证明正文结论。"
+      },
+      "url": "https://api.crossref.org/works/10.1002/andp.19053221004",
+      "sha256": "12d57ee0c1a74a972c52a5a2ef51648ac6a68ce844007dea0f37c7fe058c31ca",
+      "path": "files/12d57ee0c1a74a972c52a5a2ef51648ac6a68ce844007dea0f37c7fe058c31ca.txt"
+    }
+  },
+  "attempts": [
+    {
+      "tool": "bibliography",
+      "args": {
+        "doi": "10.1038/s41586-025-09409-w"
+      },
+      "at": "2026-12-28T08:22:39+00:00",
+      "claims": [
+        "在线取证测试，核对论文处理记录及真实书目信息"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E01"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "doi": "10.1038/s41586-026-10942-5"
+      },
+      "at": "2026-12-28T08:22:39+00:00",
+      "claims": [
+        "在线取证测试，核对论文处理记录及真实书目信息"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E02"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "doi": "10.1038/s43018-026-01224-0"
+      },
+      "at": "2026-12-28T08:22:40+00:00",
+      "claims": [
+        "在线取证测试，核对论文处理记录及真实书目信息"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E03"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "doi": "10.1038/s41556-026-02001-y"
+      },
+      "at": "2026-12-28T08:22:40+00:00",
+      "claims": [
+        "在线取证测试，核对论文处理记录及真实书目信息"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E04"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "doi": "10.1002/andp.19053221004"
+      },
+      "at": "2026-12-28T08:22:40+00:00",
+      "claims": [
+        "在线取证测试，核对论文处理记录及真实书目信息"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E05"
+    }
+  ],
+  "reports": [],
+  "claims": [
+    "在线取证测试，核对论文处理记录及真实书目信息"
+  ],
+  "gaps": [],
+  "cache": {
+    "f24e88be025e80054c02a7853444cc62d5b0b115ae75f4b4d03ffe4b7aa58c27": "E01",
+    "813e02fa7c0771baab53ca3a4a3106e5d90f16843b9c88f94ee921b154fe0afc": "E02",
+    "114a16a85435df4dc973198f056138a68e993c7b2458d0c19bbd4da968559855": "E03",
+    "d3db57bfc0754f64e3d1cb2a7dce4a34b056472e469793c8e74c5dfb4a0b4686": "E04",
+    "81d1c078899a2fb7948c505bdebe1ca5e13896e940bfffabcc6336aa43de0dec": "E05"
+  },
+  "urls": []
+}

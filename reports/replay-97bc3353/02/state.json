@@ -1,0 +1,105 @@
+{
+  "question": "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。",
+  "blind": true,
+  "materials": {
+    "citation.txt": {
+      "path": "files/ec2368c410ac8ddb7c1fdb1cf39c73f9259d5eec69a337f1968b8cbfdd693def.txt",
+      "sha256": "ec2368c410ac8ddb7c1fdb1cf39c73f9259d5eec69a337f1968b8cbfdd693def"
+    }
+  },
+  "evidence": {
+    "E01": {
+      "id": "E01",
+      "type": "read_document",
+      "title": "citation.txt",
+      "location": "L1–1",
+      "at": "2026-12-28T08:25:45+00:00",
+      "action": {
+        "file": "citation.txt"
+      },
+      "observation": {
+        "片段": [
+          {
+            "位置": "L1–1",
+            "摘录": "L1 教学改写，参考条目 [1] Electrodynamics in Moving Bodies。未提供原题名、作者或标识符。"
+          }
+        ],
+        "命中数": 1,
+        "无文本页": [],
+        "限制": "未做 OCR；表格若错位请索取源表"
+      },
+      "path": "files/ec2368c410ac8ddb7c1fdb1cf39c73f9259d5eec69a337f1968b8cbfdd693def.txt",
+      "sha256": "ec2368c410ac8ddb7c1fdb1cf39c73f9259d5eec69a337f1968b8cbfdd693def"
+    }
+  },
+  "attempts": [
+    {
+      "tool": "read_document",
+      "args": {
+        "file": "citation.txt"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E01"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "title": "Electrodynamics in Moving Bodies"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+      ],
+      "gaps": [],
+      "status": "未命中",
+      "error": "单条离线书目快照，译名无命中"
+    }
+  ],
+  "reports": [
+    {
+      "mode": "确定性回放",
+      "reason": "请求材料",
+      "at": "2026-12-28T08:25:45+00:00",
+      "seconds": 0.002,
+      "calls": 2,
+      "attempts": [
+        0,
+        2
+      ],
+      "verdict": "未核实",
+      "findings": [
+        {
+          "text": "条目只有英文译名，缺少作者和标识符。",
+          "refs": [
+            {
+              "id": "E01",
+              "anchor": "Moving Bodies"
+            }
+          ]
+        }
+      ],
+      "claims": [
+        "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+      ],
+      "gaps": [
+        "可以提供原语种题名或第一作者吗？"
+      ],
+      "question": "可以提供原语种题名或第一作者吗？"
+    }
+  ],
+  "claims": [
+    "引文 [1] 的英文题名没有命中。请查书目并判断身份，有原文题名时改用原题名。"
+  ],
+  "gaps": [
+    "可以提供原语种题名或第一作者吗？"
+  ],
+  "cache": {
+    "f0e8520897cddc647f563790af409686a9d37cf3e9b50bd0e33ed6fb5bbbbd96": "E01"
+  },
+  "urls": []
+}

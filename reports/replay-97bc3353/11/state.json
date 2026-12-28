@@ -1,0 +1,179 @@
+{
+  "question": "只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？",
+  "blind": true,
+  "materials": {
+    "notice.json": {
+      "path": "files/f26fe4587e64fe2e3459d61f1b4d558a3274b0aab9499c91bd76f5332db85448.json",
+      "sha256": "f26fe4587e64fe2e3459d61f1b4d558a3274b0aab9499c91bd76f5332db85448"
+    },
+    "notice2.json": {
+      "path": "files/25ab1712b45eb41edfce25bc69f3cdd04660e998a8c6f7a437b2e13f07a7db81.json",
+      "sha256": "25ab1712b45eb41edfce25bc69f3cdd04660e998a8c6f7a437b2e13f07a7db81"
+    }
+  },
+  "evidence": {
+    "E01": {
+      "id": "E01",
+      "type": "read_document",
+      "title": "notice.json",
+      "location": "L1–35",
+      "at": "2026-12-28T08:25:45+00:00",
+      "action": {
+        "file": "notice.json"
+      },
+      "observation": {
+        "片段": [
+          {
+            "位置": "L1–35",
+            "摘录": "L1 {\nL2   \"title\": [\nL3     \"Author Correction: Human HDAC6 senses valine abundancy to regulate DNA damage\"\nL4   ],\nL5   \"published\": {\nL6     \"date-parts\": [\nL7       [\nL8         2025,\nL9         7,\nL10         25\nL11       ]\nL12     ]\nL13   },\nL14   \"DOI\": \"10.1038/s41586-025-09409-w\",\nL15   \"URL\": \"https://doi.org/10.1038/s41586-025-09409-w\",\nL16   \"update-to\": [\nL17     {\nL18       \"DOI\": \"10.1038/s41586-024-08248-5\",\nL19       \"type\": \"correction\",\nL20       \"label\": \"Correction\",\nL21       \"source\": \"publisher\",\nL22       \"updated\": {\nL23         \"date-parts\": [\nL24           [\nL25             2025,\nL26             7,\nL27             25\nL28           ]\nL29         ],\nL30         \"date-time\": \"2025-07-25T00:00:00Z\",\nL31         \"timestamp\": 1753401600000\nL32       }\nL33     }\nL34   ]\nL35 }"
+          }
+        ],
+        "命中数": 1,
+        "无文本页": [],
+        "限制": "未做 OCR；表格若错位请索取源表"
+      },
+      "path": "files/f26fe4587e64fe2e3459d61f1b4d558a3274b0aab9499c91bd76f5332db85448.json",
+      "sha256": "f26fe4587e64fe2e3459d61f1b4d558a3274b0aab9499c91bd76f5332db85448"
+    },
+    "E02": {
+      "id": "E02",
+      "type": "read_document",
+      "title": "notice2.json",
+      "location": "L1–35",
+      "at": "2026-12-28T08:25:45+00:00",
+      "action": {
+        "file": "notice2.json"
+      },
+      "observation": {
+        "片段": [
+          {
+            "位置": "L1–35",
+            "摘录": "L1 {\nL2   \"title\": [\nL3     \"Retraction Note: Human HDAC6 senses valine abundancy to regulate DNA damage\"\nL4   ],\nL5   \"published\": {\nL6     \"date-parts\": [\nL7       [\nL8         2026,\nL9         7,\nL10         29\nL11       ]\nL12     ]\nL13   },\nL14   \"DOI\": \"10.1038/s41586-026-10942-5\",\nL15   \"URL\": \"https://doi.org/10.1038/s41586-026-10942-5\",\nL16   \"update-to\": [\nL17     {\nL18       \"DOI\": \"10.1038/s41586-024-08248-5\",\nL19       \"type\": \"retraction\",\nL20       \"label\": \"Retraction\",\nL21       \"source\": \"publisher\",\nL22       \"updated\": {\nL23         \"date-parts\": [\nL24           [\nL25             2026,\nL26             7,\nL27             29\nL28           ]\nL29         ],\nL30         \"date-time\": \"2026-07-29T00:00:00Z\",\nL31         \"timestamp\": 1785283200000\nL32       }\nL33     }\nL34   ]\nL35 }"
+          }
+        ],
+        "命中数": 1,
+        "无文本页": [],
+        "限制": "未做 OCR；表格若错位请索取源表"
+      },
+      "path": "files/25ab1712b45eb41edfce25bc69f3cdd04660e998a8c6f7a437b2e13f07a7db81.json",
+      "sha256": "25ab1712b45eb41edfce25bc69f3cdd04660e998a8c6f7a437b2e13f07a7db81"
+    }
+  },
+  "attempts": [
+    {
+      "tool": "read_document",
+      "args": {
+        "file": "notice.json"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E01"
+    },
+    {
+      "tool": "read_document",
+      "args": {
+        "file": "notice.json"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？"
+      ],
+      "gaps": [],
+      "status": "缓存",
+      "id": "E01"
+    },
+    {
+      "tool": "read_document",
+      "args": {
+        "file": "notice2.json"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E02"
+    }
+  ],
+  "reports": [
+    {
+      "mode": "确定性回放",
+      "reason": "取证结束",
+      "at": "2026-12-28T08:25:45+00:00",
+      "seconds": 0.001,
+      "calls": 1,
+      "attempts": [
+        0,
+        1
+      ],
+      "verdict": "作者更正",
+      "findings": [
+        {
+          "text": "出版社登记 2025-07-25 作者更正。",
+          "refs": [
+            {
+              "id": "E01",
+              "anchor": "correction"
+            }
+          ]
+        }
+      ],
+      "claims": [
+        "只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？"
+      ],
+      "gaps": [],
+      "explanation": "只反映本轮给出的记录，不能排除后续更新。"
+    },
+    {
+      "mode": "确定性回放",
+      "reason": "取证结束",
+      "at": "2026-12-28T08:25:45+00:00",
+      "seconds": 0.003,
+      "calls": 2,
+      "attempts": [
+        1,
+        3
+      ],
+      "verdict": "期刊撤稿",
+      "findings": [
+        {
+          "text": "出版社登记 2025-07-25 作者更正。",
+          "refs": [
+            {
+              "id": "E01",
+              "anchor": "correction"
+            }
+          ]
+        },
+        {
+          "text": "2026-07-29 的撤稿记录指向同一篇原文。",
+          "refs": [
+            {
+              "id": "E02",
+              "anchor": "retraction"
+            }
+          ]
+        }
+      ],
+      "claims": [
+        "只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？"
+      ],
+      "gaps": [],
+      "update": "初次只见更正。新记录日期更晚且原 DOI 相同，最新状态更新为期刊撤稿。"
+    }
+  ],
+  "claims": [
+    "只依据本轮已提供的出版记录，这篇论文最近一次有据可查的处理是什么？"
+  ],
+  "gaps": [],
+  "cache": {
+    "a428a1d4b79a9b225b03d5c0b475a837c87a0c4b40ee7fe4a14a563e9c90835a": "E01",
+    "d4c75b1276dc75153caf5d9982f451495850c50e572d9acd956daedb6900a29a": "E02"
+  },
+  "urls": []
+}

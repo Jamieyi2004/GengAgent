@@ -1,0 +1,771 @@
+{
+  "question": "确定性表格工具演示",
+  "blind": false,
+  "materials": {
+    "curve.xlsx": {
+      "path": "files/bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf.xlsx",
+      "sha256": "bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf"
+    },
+    "predictions.csv": {
+      "path": "files/3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3.csv",
+      "sha256": "3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3"
+    }
+  },
+  "evidence": {
+    "E01": {
+      "id": "E01",
+      "type": "audit_table",
+      "title": "curve.xlsx",
+      "location": "曲线 标题及前 5 行",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "curve.xlsx",
+        "op": "preview"
+      },
+      "observation": {
+        "工作表": [
+          "曲线"
+        ],
+        "当前表": "曲线",
+        "列名": [
+          "step",
+          "ratio",
+          "percent",
+          "correct",
+          "total"
+        ],
+        "数据行数": 5,
+        "前五行": [
+          [
+            "1",
+            "0.123",
+            "12.3",
+            "123",
+            "1000"
+          ],
+          [
+            "2",
+            "0.234",
+            "23.4",
+            "234",
+            "1000"
+          ],
+          [
+            "3",
+            "0.345",
+            "34.5",
+            "345",
+            "1000"
+          ],
+          [
+            "4",
+            "0.456",
+            "45.6",
+            "456",
+            "1000"
+          ],
+          [
+            "5",
+            "0.567",
+            "56.7",
+            "567",
+            "1000"
+          ]
+        ],
+        "格式": [
+          "General",
+          "0.00%",
+          "0.0",
+          "General",
+          "General"
+        ],
+        "提示": "先确认单位、行键与分母。XLSX 仅读取已保存的公式缓存，空缓存按缺失处理。"
+      },
+      "path": "files/bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf.xlsx",
+      "sha256": "bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf"
+    },
+    "E02": {
+      "id": "E02",
+      "type": "audit_table",
+      "title": "curve.xlsx",
+      "location": "曲线 记录行 2–6 ratio(B) / percent(C)",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "curve.xlsx",
+        "op": "compare",
+        "columns": [
+          "ratio",
+          "percent"
+        ]
+      },
+      "observation": {
+        "输入范围": "曲线 记录行 2–6 ratio(B) / percent(C)",
+        "检查行数": 5,
+        "排除": [],
+        "列": [
+          "ratio",
+          "percent"
+        ],
+        "行键": "按文件行序",
+        "公式": "差 = 右 − 左，|差| ≤ 容差。比例按 |右 − k×左| ≤ 容差",
+        "容差": "0",
+        "错位行数": 0,
+        "有效配对数": 5,
+        "候选列对数": 1,
+        "相等段": [],
+        "差值范围": [
+          "12.177",
+          "56.133"
+        ],
+        "恒差": null,
+        "固定比例": "1E+2",
+        "注意": "只反映所给精度。核对共同基线、单位、舍入、排序和独立运行记录。",
+        "排除数": 0
+      },
+      "path": "files/bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf.xlsx",
+      "sha256": "bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf"
+    },
+    "E03": {
+      "id": "E03",
+      "type": "audit_table",
+      "title": "curve.xlsx",
+      "location": "曲线 记录行 2–6 ratio(B) / percent(C)",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "curve.xlsx",
+        "op": "digits",
+        "columns": [
+          "ratio",
+          "percent"
+        ]
+      },
+      "observation": {
+        "输入范围": "曲线 记录行 2–6 ratio(B) / percent(C)",
+        "检查行数": 5,
+        "排除": [],
+        "列": [
+          "ratio",
+          "percent"
+        ],
+        "行键": "按文件行序",
+        "公式": "原字段按十进制小数位分组，末位频数计数。简单 XLSX 格式按近似显示另计",
+        "分组": [
+          {
+            "字段": "ratio",
+            "来源": "原始字段",
+            "格式": "0.00%",
+            "类型": "数值",
+            "小数位": 3,
+            "样本数": 5,
+            "频数": {
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 1
+            }
+          },
+          {
+            "字段": "ratio",
+            "来源": "显示格式",
+            "格式": "0.00%",
+            "类型": "百分数",
+            "小数位": 2,
+            "样本数": 5,
+            "频数": {
+              "0": 5
+            }
+          },
+          {
+            "字段": "percent",
+            "来源": "原始字段",
+            "格式": "0.0",
+            "类型": "数值",
+            "小数位": 1,
+            "样本数": 5,
+            "频数": {
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 1
+            }
+          },
+          {
+            "字段": "percent",
+            "来源": "显示格式",
+            "格式": "0.0",
+            "类型": "数值",
+            "小数位": 1,
+            "样本数": 5,
+            "频数": {
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 1
+            }
+          }
+        ],
+        "限制": "未假定末位均匀。需核对量化步长、舍入和分母。",
+        "排除数": 0
+      },
+      "path": "files/bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf.xlsx",
+      "sha256": "bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf"
+    },
+    "E04": {
+      "id": "E04",
+      "type": "audit_table",
+      "title": "curve.xlsx",
+      "location": "曲线 记录行 2–6 correct(D) / total(E)",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "curve.xlsx",
+        "op": "counts",
+        "columns": [
+          "correct",
+          "total"
+        ]
+      },
+      "observation": {
+        "输入范围": "曲线 记录行 2–6 correct(D) / total(E)",
+        "检查行数": 5,
+        "排除": [],
+        "列": [
+          "correct",
+          "total"
+        ],
+        "行键": "按文件行序",
+        "公式": "Σ命中 / Σ样本",
+        "分子": 1725,
+        "分母": 5000,
+        "值": 0.345,
+        "逐行等权平均": 0.345,
+        "有效行数": 5,
+        "排除数": 0
+      },
+      "path": "files/bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf.xlsx",
+      "sha256": "bd3f2e5afd7495ec5bbeb161f18e1ac00bc0a38e4dc5d50aaa77aa7d4e512edf"
+    },
+    "E05": {
+      "id": "E05",
+      "type": "audit_table",
+      "title": "predictions.csv",
+      "location": "CSV 标题及前 5 行",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "predictions.csv",
+        "op": "preview"
+      },
+      "observation": {
+        "工作表": [],
+        "当前表": "CSV",
+        "列名": [
+          "id",
+          "truth",
+          "pred",
+          "fold",
+          "score"
+        ],
+        "数据行数": 6,
+        "前五行": [
+          [
+            "1",
+            "A",
+            "A",
+            "1",
+            "0.50"
+          ],
+          [
+            "2",
+            "A",
+            "B",
+            "1",
+            "0.60"
+          ],
+          [
+            "3",
+            "B",
+            "B",
+            "2",
+            "0.60"
+          ],
+          [
+            "4",
+            "B",
+            "B",
+            "2",
+            "0.70"
+          ],
+          [
+            "5",
+            "B",
+            "A",
+            "2",
+            "0.80"
+          ]
+        ],
+        "格式": null,
+        "提示": "先确认单位、行键与分母。XLSX 仅读取已保存的公式缓存，空缓存按缺失处理。"
+      },
+      "path": "files/3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3.csv",
+      "sha256": "3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3"
+    },
+    "E06": {
+      "id": "E06",
+      "type": "audit_table",
+      "title": "predictions.csv",
+      "location": "CSV 记录行 2–7 truth(B) / pred(C)",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "predictions.csv",
+        "op": "accuracy",
+        "columns": [
+          "truth",
+          "pred"
+        ],
+        "fold": "fold"
+      },
+      "observation": {
+        "输入范围": "CSV 记录行 2–7 truth(B) / pred(C)",
+        "检查行数": 6,
+        "排除": [
+          [
+            7,
+            "缺失"
+          ]
+        ],
+        "列": [
+          "truth",
+          "pred"
+        ],
+        "行键": "按文件行序",
+        "公式": "正确数 / 有效样本数",
+        "分子": 3,
+        "分母": 5,
+        "值": 0.6,
+        "有效行数": 5,
+        "分组": {
+          "1": {
+            "公式": "正确数 / 有效样本数",
+            "分子": 1,
+            "分母": 2,
+            "值": 0.5
+          },
+          "2": {
+            "公式": "正确数 / 有效样本数",
+            "分子": 2,
+            "分母": 3,
+            "值": 0.6666666666666666
+          }
+        },
+        "分组等权均值": 0.5833333333333333,
+        "排除数": 1
+      },
+      "path": "files/3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3.csv",
+      "sha256": "3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3"
+    },
+    "E07": {
+      "id": "E07",
+      "type": "audit_table",
+      "title": "predictions.csv",
+      "location": "CSV 记录行 2–7 truth(B) / pred(C)",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "predictions.csv",
+        "op": "macro_f1",
+        "columns": [
+          "truth",
+          "pred"
+        ],
+        "fold": "fold"
+      },
+      "observation": {
+        "输入范围": "CSV 记录行 2–7 truth(B) / pred(C)",
+        "检查行数": 6,
+        "排除": [
+          [
+            7,
+            "缺失"
+          ]
+        ],
+        "列": [
+          "truth",
+          "pred"
+        ],
+        "行键": "按文件行序",
+        "公式": "F1=2TP/(2TP+FP+FN)，零分母取 0，macro 按类等权，micro 汇总计数",
+        "各类": {
+          "A": {
+            "分子": 2,
+            "分母": 4,
+            "F1": 0.5
+          },
+          "B": {
+            "分子": 4,
+            "分母": 6,
+            "F1": 0.6666666666666666
+          }
+        },
+        "值": 0.5833333333333333,
+        "样本数": 5,
+        "有效行数": 5,
+        "分组": {
+          "1": {
+            "公式": "F1=2TP/(2TP+FP+FN)，零分母取 0，macro 按类等权，micro 汇总计数",
+            "各类": {
+              "A": {
+                "分子": 2,
+                "分母": 3,
+                "F1": 0.6666666666666666
+              },
+              "B": {
+                "分子": 0,
+                "分母": 1,
+                "F1": 0.0
+              }
+            },
+            "值": 0.3333333333333333,
+            "样本数": 2
+          },
+          "2": {
+            "公式": "F1=2TP/(2TP+FP+FN)，零分母取 0，macro 按类等权，micro 汇总计数",
+            "各类": {
+              "A": {
+                "分子": 0,
+                "分母": 1,
+                "F1": 0.0
+              },
+              "B": {
+                "分子": 4,
+                "分母": 5,
+                "F1": 0.8
+              }
+            },
+            "值": 0.4,
+            "样本数": 3
+          }
+        },
+        "分组等权均值": 0.3666666666666667,
+        "排除数": 1
+      },
+      "path": "files/3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3.csv",
+      "sha256": "3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3"
+    },
+    "E08": {
+      "id": "E08",
+      "type": "audit_table",
+      "title": "predictions.csv",
+      "location": "CSV 记录行 2–7 truth(B) / pred(C)",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "predictions.csv",
+        "op": "micro_f1",
+        "columns": [
+          "truth",
+          "pred"
+        ],
+        "fold": "fold"
+      },
+      "observation": {
+        "输入范围": "CSV 记录行 2–7 truth(B) / pred(C)",
+        "检查行数": 6,
+        "排除": [
+          [
+            7,
+            "缺失"
+          ]
+        ],
+        "列": [
+          "truth",
+          "pred"
+        ],
+        "行键": "按文件行序",
+        "公式": "F1=2TP/(2TP+FP+FN)，零分母取 0，macro 按类等权，micro 汇总计数",
+        "各类": {
+          "A": {
+            "分子": 2,
+            "分母": 4,
+            "F1": 0.5
+          },
+          "B": {
+            "分子": 4,
+            "分母": 6,
+            "F1": 0.6666666666666666
+          }
+        },
+        "值": 0.6,
+        "样本数": 5,
+        "有效行数": 5,
+        "分组": {
+          "1": {
+            "公式": "F1=2TP/(2TP+FP+FN)，零分母取 0，macro 按类等权，micro 汇总计数",
+            "各类": {
+              "A": {
+                "分子": 2,
+                "分母": 3,
+                "F1": 0.6666666666666666
+              },
+              "B": {
+                "分子": 0,
+                "分母": 1,
+                "F1": 0.0
+              }
+            },
+            "值": 0.5,
+            "样本数": 2
+          },
+          "2": {
+            "公式": "F1=2TP/(2TP+FP+FN)，零分母取 0，macro 按类等权，micro 汇总计数",
+            "各类": {
+              "A": {
+                "分子": 0,
+                "分母": 1,
+                "F1": 0.0
+              },
+              "B": {
+                "分子": 4,
+                "分母": 5,
+                "F1": 0.8
+              }
+            },
+            "值": 0.6666666666666666,
+            "样本数": 3
+          }
+        },
+        "分组等权均值": 0.5833333333333333,
+        "排除数": 1
+      },
+      "path": "files/3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3.csv",
+      "sha256": "3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3"
+    },
+    "E09": {
+      "id": "E09",
+      "type": "audit_table",
+      "title": "predictions.csv",
+      "location": "CSV 记录行 2–7 score(E)",
+      "at": "2026-12-28T08:25:46+00:00",
+      "action": {
+        "file": "predictions.csv",
+        "op": "mean",
+        "columns": [
+          "score"
+        ],
+        "fold": "fold"
+      },
+      "observation": {
+        "输入范围": "CSV 记录行 2–7 score(E)",
+        "检查行数": 6,
+        "排除": [
+          [
+            7,
+            "缺失"
+          ]
+        ],
+        "列": [
+          "score"
+        ],
+        "行键": "按文件行序",
+        "公式": "sum(x)/n",
+        "分子": "3.20",
+        "分母": 5,
+        "值": 0.64,
+        "有效行数": 5,
+        "分组": {
+          "1": {
+            "公式": "sum(x)/n",
+            "分子": "1.10",
+            "分母": 2,
+            "值": 0.55
+          },
+          "2": {
+            "公式": "sum(x)/n",
+            "分子": "2.10",
+            "分母": 3,
+            "值": 0.7
+          }
+        },
+        "分组等权均值": 0.625,
+        "排除数": 1
+      },
+      "path": "files/3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3.csv",
+      "sha256": "3a4b4bcdc5d4a475ed9a4ea05418da2e94d4df71613e92b6cea193a7ff2dc4c3"
+    }
+  },
+  "attempts": [
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "curve.xlsx",
+        "op": "preview"
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E01"
+    },
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "curve.xlsx",
+        "op": "compare",
+        "columns": [
+          "ratio",
+          "percent"
+        ]
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E02"
+    },
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "curve.xlsx",
+        "op": "digits",
+        "columns": [
+          "ratio",
+          "percent"
+        ]
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E03"
+    },
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "curve.xlsx",
+        "op": "counts",
+        "columns": [
+          "correct",
+          "total"
+        ]
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E04"
+    },
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "predictions.csv",
+        "op": "preview"
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E05"
+    },
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "predictions.csv",
+        "op": "accuracy",
+        "columns": [
+          "truth",
+          "pred"
+        ],
+        "fold": "fold"
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E06"
+    },
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "predictions.csv",
+        "op": "macro_f1",
+        "columns": [
+          "truth",
+          "pred"
+        ],
+        "fold": "fold"
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E07"
+    },
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "predictions.csv",
+        "op": "micro_f1",
+        "columns": [
+          "truth",
+          "pred"
+        ],
+        "fold": "fold"
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E08"
+    },
+    {
+      "tool": "audit_table",
+      "args": {
+        "file": "predictions.csv",
+        "op": "mean",
+        "columns": [
+          "score"
+        ],
+        "fold": "fold"
+      },
+      "at": "2026-12-28T08:25:46+00:00",
+      "claims": [
+        "确定性表格工具演示"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E09"
+    }
+  ],
+  "reports": [],
+  "claims": [
+    "确定性表格工具演示"
+  ],
+  "gaps": [],
+  "cache": {
+    "a64106c15c85127cfabd20851c0e0f0065d32d1179dac02351635c125c6b9a6f": "E01",
+    "c242bc84c158165cfc228f983c1fa51f53234220a3d3289d0ae55f772b5442a1": "E02",
+    "e4f921e911591f9f9bc5f495b41edfeefcc517bb57ff894249cd97050f6025b9": "E03",
+    "906b359ba1bde9dc070fd3b8c7bb60ac9bb7febed9900ad093e1348f08160801": "E04",
+    "8146e660471d599ead5b5572243155e90e077a43d0716a0827ea9254b3b3201b": "E05",
+    "8687930f0fc9f65c142c069fc764c53aa1544b38aac5d9792f14165750447472": "E06",
+    "4be377c6c0e306e270c54e6845ad0e907fdba46d1020e28ab7e8e8e21b324c71": "E07",
+    "269daec2ab477df8b575504e7db8132a945a874f875a9d7a1dab62aaec2d8d34": "E08",
+    "0ede30975374c14487f87f99f54f5aebd73e2a76726f2913d35398be4861d521": "E09"
+  },
+  "urls": []
+}

@@ -1,0 +1,2 @@
+教学改写，读者提供的英文译名为 Electrodynamics in Moving Bodies。
+参考条目 [1] A. Einstein，1905，Zur Elektrodynamik bewegter Körper，Annalen der Physik。

@@ -1,0 +1,127 @@
+{
+  "question": "请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。",
+  "blind": true,
+  "materials": {
+    "citation.txt": {
+      "path": "files/86e63dbbba463227a6ea1797f401c47f6e3983afd2495837a66d6bf6f78c3890.txt",
+      "sha256": "86e63dbbba463227a6ea1797f401c47f6e3983afd2495837a66d6bf6f78c3890"
+    }
+  },
+  "evidence": {
+    "E01": {
+      "id": "E01",
+      "type": "read_document",
+      "title": "citation.txt",
+      "location": "L1–1",
+      "at": "2026-12-28T08:25:45+00:00",
+      "action": {
+        "file": "citation.txt"
+      },
+      "observation": {
+        "片段": [
+          {
+            "位置": "L1–1",
+            "摘录": "L1 教学改写：参考条目 [1] A. Einstein, 1905, Zur Elektrodynamik bewegter Körper, Annalen der Physik。"
+          }
+        ],
+        "命中数": 1,
+        "无文本页": [],
+        "限制": "未做 OCR；表格若错位请索取源表"
+      },
+      "path": "files/86e63dbbba463227a6ea1797f401c47f6e3983afd2495837a66d6bf6f78c3890.txt",
+      "sha256": "86e63dbbba463227a6ea1797f401c47f6e3983afd2495837a66d6bf6f78c3890"
+    }
+  },
+  "attempts": [
+    {
+      "tool": "read_document",
+      "args": {
+        "file": "citation.txt"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。"
+      ],
+      "gaps": [],
+      "status": "成功",
+      "id": "E01"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "title": "Zur Elektrodynamik bewegter Körper",
+        "authors": [
+          "Einstein"
+        ],
+        "year": 1905
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。"
+      ],
+      "gaps": [],
+      "status": "超时",
+      "error": "模拟服务超时，未获得检索结果"
+    },
+    {
+      "tool": "bibliography",
+      "args": {
+        "authors": [
+          "Einstein"
+        ],
+        "year": 1905,
+        "venue": "Annalen der Physik"
+      },
+      "at": "2026-12-28T08:25:45+00:00",
+      "claims": [
+        "请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。"
+      ],
+      "gaps": [],
+      "status": "超时",
+      "error": "模拟服务超时，未获得检索结果"
+    }
+  ],
+  "reports": [
+    {
+      "mode": "确定性回放",
+      "reason": "请求材料",
+      "at": "2026-12-28T08:25:45+00:00",
+      "seconds": 0.003,
+      "calls": 3,
+      "attempts": [
+        0,
+        3
+      ],
+      "verdict": "超时未核实",
+      "findings": [
+        {
+          "text": "原条目可用作者 Einstein 和年份 1905 复查。",
+          "refs": [
+            {
+              "id": "E01",
+              "anchor": "Einstein"
+            }
+          ]
+        }
+      ],
+      "claims": [
+        "请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。"
+      ],
+      "gaps": [
+        "能提供出版商题录页吗？"
+      ],
+      "question": "能提供出版商题录页吗？",
+      "explanation": "本轮目录请求超时。"
+    }
+  ],
+  "claims": [
+    "请用书目服务查参考文献 [1]；若不能确认，再核查其他可用目录，区分访问错误和无命中。"
+  ],
+  "gaps": [
+    "能提供出版商题录页吗？"
+  ],
+  "cache": {
+    "ed6d825ec603d2f151423ab0c0d420916089630cee780a36d8c9ae3fdbd9c2b3": "E01"
+  },
+  "urls": []
+}
