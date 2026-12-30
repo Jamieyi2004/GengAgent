@@ -323,7 +323,7 @@ def score(s, r, rub, task):
 
 def evaluate(api=None, budget=10):
     tasks = load(BENCH / "tasks.json")
-    root = ROOT / "reports" / ("model-" if api else "replay-")
+    root = ROOT / ".geng" / ("model-" if api else "replay-")
     root = root.with_name(root.name + uuid.uuid4().hex[:8])
     sessions = []
     for i, t in enumerate(tasks):
@@ -367,7 +367,8 @@ def evaluate(api=None, budget=10):
         ("故障注入及成功对照", scores[11:]),
         ("合计", scores),
     ]:
-        total = lambda k: sum(r[k] for r in rows)
+        def total(k):
+            return sum(r[k] for r in rows)
         stats[label] = dict(
             判断=[total("判断"), len(rows)],
             定位锚点=[sum(r["引用"][i] for r in rows) for i in (0, 1)],
@@ -378,6 +379,11 @@ def evaluate(api=None, budget=10):
         )
     save(
         root / "summary.json",
-        dict(模式="真实模型" if api else "固定回放", 分组=stats, 逐项=scores),
+        dict(
+            模式="真实模型" if api else "固定回放",
+            分组=stats,
+            逐项=scores,
+            **({"服务": api.provider, "模型": api.model} if api else {}),
+        ),
     )
     print(encode(stats), root)

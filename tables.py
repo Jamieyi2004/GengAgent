@@ -88,7 +88,8 @@ def audit(path, a):
     hi = a.get("end", len(rows) + 1)
     if not 2 <= lo <= hi <= len(rows) + 1:
         raise ValueError("请检查行范围，数据从第 2 行开始")
-    ix = lambda k: h.index(k)
+    def ix(k):
+        return h.index(k)
     used = a.get("columns", [])
     if not used:
         raise ValueError("请提供 columns")

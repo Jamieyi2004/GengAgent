@@ -2,7 +2,6 @@
 
 import argparse
 import json
-import os
 import re
 import sys
 import time
@@ -12,6 +11,7 @@ from dotenv import load_dotenv
 from jsonschema import ValidationError, validate
 
 from evidence import ROOT, Investigation, Miss, encode, load, now
+from providers import PROVIDERS, client
 
 PROMPT = (ROOT / "PROMPT.md").read_text(encoding="utf8")
 S = {"type": "string", "minLength": 1}
@@ -228,21 +228,6 @@ def render(s, r):
     return "\n".join(lines)
 
 
-def client():
-    from openai import OpenAI
-
-    if not os.getenv("OPENAI_API_KEY") or not os.getenv("OPENAI_MODEL"):
-        raise ValueError(
-            "ask 与 eval --model 需要 OPENAI_API_KEY、OPENAI_MODEL。无密钥请使用 demo、case、eval。"
-        )
-    return OpenAI(
-        api_key=os.environ["OPENAI_API_KEY"],
-        base_url=os.getenv("OPENAI_BASE_URL") or None,
-        timeout=55,
-        max_retries=1,
-    )
-
-
 def compact(obj, limit=7000):
     text = encode(obj)
     return (
@@ -252,7 +237,7 @@ def compact(obj, limit=7000):
     )
 
 
-def verify_support(s, api, model, args):
+def verify_support(s, api, args):
     """独立上下文，只发送候选报告与它实际使用的材料，不发送评分表。"""
     if not args["findings"]:
         return
@@ -281,37 +266,29 @@ def verify_support(s, api, model, args):
         ["items", "summary", "issue"],
     )
     try:
-        msg = (
-            api.chat.completions.create(
-                model=model,
-                messages=[
-                    dict(role="system", content=instruction),
-                    dict(
-                        role="user",
-                        content=encode(
-                            dict(
-                                问题=s.state["question"],
-                                报告=args,
-                                引文=citations,
-                                查询状态=[
-                                    [x["tool"], x["status"]]
-                                    for x in s.state["attempts"]
-                                ],
-                            )
-                        ),
+        msg = api.call(
+            messages=[
+                dict(role="system", content=instruction),
+                dict(
+                    role="user",
+                    content=encode(
+                        dict(
+                            问题=s.state["question"],
+                            报告=args,
+                            引文=citations,
+                            查询状态=[
+                                [x["tool"], x["status"]] for x in s.state["attempts"]
+                            ],
+                        )
                     ),
-                ],
-                tools=[
-                    dict(
-                        type="function", function=dict(name="verify", parameters=schema)
-                    )
-                ],
-                tool_choice="required",
-                parallel_tool_calls=False,
-            )
-            .choices[0]
-            .message
+                ),
+            ],
+            tools=[
+                dict(type="function", function=dict(name="verify", parameters=schema))
+            ],
         )
+        if len(msg.tool_calls or []) != 1:
+            raise ValueError("复核须返回一次 verify 调用")
         call = msg.tool_calls[0].function
         if call.name != "verify":
             raise ValueError
@@ -335,7 +312,8 @@ def verify_support(s, api, model, args):
         raise ValueError("引文复核未通过 " + result["issue"][:200])
 
 
-def investigate(s, api, mode="真实模型", model=None):
+def investigate(s, api, mode="真实模型"):
+    mode = f"{mode} · {api.provider} / {api.model}"
     started = time.monotonic()
     old = s.state["reports"][-1:] or []
     initial = dict(
@@ -368,17 +346,7 @@ def investigate(s, api, mode="真实模型", model=None):
             and (s.remaining or t["function"]["name"] in ("finish", "request_material"))
         ]
         try:
-            msg = (
-                api.chat.completions.create(
-                    model=model or os.environ["OPENAI_MODEL"],
-                    messages=messages,
-                    tools=tools,
-                    tool_choice="required",
-                    parallel_tool_calls=False,
-                )
-                .choices[0]
-                .message
-            )
+            msg = api.call(messages, tools)
         except Exception as exc:
             s.state["attempts"].append(
                 dict(tool="模型", status=type(exc).__name__, at=now())
@@ -411,7 +379,7 @@ def investigate(s, api, mode="真实模型", model=None):
             s.state["gaps"] = args["gaps"]
             if name in ("finish", "request_material"):
                 check_end(s, name, args)
-                verify_support(s, api, model or os.environ["OPENAI_MODEL"], args)
+                verify_support(s, api, args)
                 return finalize(
                     s,
                     mode,
@@ -515,6 +483,9 @@ def main():
     ev = sub.add_parser("eval")
     ev.add_argument("--model", action="store_true")
     for p in (ask, ev):
+        p.add_argument(
+            "--provider", choices=PROVIDERS, help="覆盖 .env 中的 LLM_PROVIDER"
+        )
         p.add_argument("--budget", type=int, default=10)
     args = parser.parse_args()
     if args.cmd == "case":
@@ -575,14 +546,16 @@ def main():
         if args.cmd == "demo":
             demo_run(args.which)
         else:
-            evaluate(client() if args.model else None, args.budget)
+            if args.provider and not args.model:
+                parser.error("评测指定服务时请同时传 --model，固定回放无需 --provider")
+            evaluate(client(args.provider) if args.model else None, args.budget)
         return
     if args.id and not re.fullmatch("[a-f0-9]{12}", args.id):
         raise ValueError("无效 ID")
     path = ROOT / ".geng" / (args.id or uuid.uuid4().hex[:12])
     if args.id and not (path / "state.json").exists():
         raise ValueError("未找到调查")
-    api = client()
+    api = client(args.provider)
     s = Investigation(path, args.question, args.budget, args.offline)
     for f in args.file:
         s.attach(f)
